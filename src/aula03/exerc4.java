@@ -9,4 +9,4 @@ public class exerc4 {
         System.out.println("Valor int (após casting explícito): " + valorInt);
     }
 }
-}
+

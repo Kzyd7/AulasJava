@@ -2,7 +2,7 @@ package aula04;
 
 import java.util.Scanner;
 
-public class Exercico01 {
+public class Exercico10{
     public static void main(String[] args) {
         Scanner scanner = new Scanner(System.in);
 

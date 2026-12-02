@@ -14,4 +14,4 @@ public class exerc5 {
     System.out.println("Soma total das notas: " + somaNotas);
 }
 }
-}
+

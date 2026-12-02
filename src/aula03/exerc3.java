@@ -9,4 +9,4 @@ public class exerc3 {
         System.out.println("Valor double (após casting implícito): " + valorDouble);
     }
 }
-}
+

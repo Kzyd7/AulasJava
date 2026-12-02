@@ -11,4 +11,4 @@ public class exerc7 {
         System.out.println("(cond1 AND cond3) OR cond2: " + ((cond1 && cond3) || cond2));
     }
 }
-}
+

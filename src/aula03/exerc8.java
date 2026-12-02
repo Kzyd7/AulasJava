@@ -12,4 +12,4 @@ public class exerc8 {
         System.out.println("Área do retângulo: " + area);
     }
 }
-}
+

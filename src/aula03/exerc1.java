@@ -11,4 +11,4 @@ public class exerc1 {
         System.out.println("Peso: " + peso + " kg");
     }
 }
-}
+

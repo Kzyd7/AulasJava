@@ -14,4 +14,3 @@ public class exerc6 {
         System.out.println("a != b : " + (a != b));
     }
 }
-}

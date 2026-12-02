@@ -12,4 +12,4 @@ public class exerc2 {
         System.out.println("Salário total: R$ " + salarioTotal);
     }
 }
-}
+
